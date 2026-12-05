@@ -1,0 +1,25 @@
+# AWS & AI FinOps Guard — Open-Core CLI, MCP Server & VS Code Extension
+
+> Zero-dependency Python CLI, stdio MCP Server (Claude Desktop / Cursor / Windsurf), GitHub Action (SARIF), and VS Code Extension that detects AWS Cloud waste (unattached EBS, idle NAT Gateways, unassociated Elastic IPs, over-provisioned RDS/EC2) and LLM/Bedrock token spend leaks locally with zero credentials leaving your machine.
+
+- Repository: https://github.com/gabhack/aws-finops-guard
+- Live Interactive Sandbox & Storefront: https://gabhack.github.io/turingtec-agent-studio/
+- Live B2B AI Agents Platform: https://turingagentes.com/
+- Pro Bundle & Self-Hosted Kits ($39–$99): https://gabbler407.gumroad.com/
+
+## Instant Quickstart (Zero Cloud Credentials Required)
+```bash
+git clone https://github.com/gabhack/aws-finops-guard.git
+cd aws-finops-guard
+python3 -m aws_finops_guard --demo
+```
+
+## Exposed MCP Server Tools (`stdio`)
+- `audit_aws_finops_snapshot`: Analyzes an AWS resource & billing JSON snapshot for unattached EBS gp2/gp3 volumes, unassociated Elastic IPs, idle NAT Gateways, stopped EC2 instances with attached storage, and oversized RDS instances, returning monthly/annual USD savings and Terraform remediation snippets.
+- `audit_llm_token_waste`: Evaluates Amazon Bedrock, OpenAI, and Gemini prompt/cache telemetry to flag missing prompt caching, oversized system prompts, and suboptimal model routing.
+- `generate_finops_sarif`: Exports CI/CD-ready SARIF findings for GitHub Code Scanning and pull request gates.
+
+## Related TuringTec Open-Core Projects
+- [TuringTec Agent Studio (EN + ES Demos & ROI Calculators)](https://gabhack.github.io/turingtec-agent-studio/)
+- [Apify Cloud & FinOps MCP Suite (3 Dual-Mode MCP Servers)](https://github.com/gabhack/apify-cloud-mcp-suite)
+- [CloudCert Lab (11 AWS/Azure/GCP Cert Simulators · 2,860 Scenarios)](https://gabhack.github.io/cloudcert-lab/)
