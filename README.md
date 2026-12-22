@@ -9,7 +9,7 @@
 Zero-dependency **Open-Core CLI & Model Context Protocol (MCP) Server** that audits AWS infrastructure snapshots and AI Agent / LLM token spend in seconds — locally, read-only, with **zero cloud credentials sent to any third party**.
 
 > **Try Our Free Browser-Only AWS & AI FinOps Tools (Zero Install · Zero Signup):**
-> - **93 Free AWS & LLM FinOps Calculators (Pinecone/Qdrant/pgvector, Lightsail/Hetzner/DO, Vercel/CF/Amplify, S3/R2/B2, Dec 2026 LLMs, NAT GW, EBS gp3):** https://gabhack.github.io/aws-cloud-tools/
+> - **96 Free AWS & LLM FinOps Calculators (Pinecone/Qdrant/pgvector, Lightsail/Hetzner/DO, Vercel/CF/Amplify, S3/R2/B2, Dec 2026 LLMs, NAT GW, EBS gp3):** https://gabhack.github.io/aws-cloud-tools/
 > - **Interactive Tool Comparison & Savings Calculator:** https://gabhack.github.io/turingtec-agent-studio/compare/aws-finops-open-source-tools/
 > - **Open-Core AWS AI SaaS Terraform Starter (FastAPI + Bedrock + ECS Fargate Graviton):** https://github.com/gabhack/aws-ai-saas-terraform-starter
 
