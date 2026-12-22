@@ -9,7 +9,7 @@
 Zero-dependency **Open-Core CLI & Model Context Protocol (MCP) Server** that audits AWS infrastructure snapshots and AI Agent / LLM token spend in seconds — locally, read-only, with **zero cloud credentials sent to any third party**.
 
 > **Try Our Free Browser-Only AWS & AI FinOps Tools (Zero Install · Zero Signup):**
-> - **80 Free AWS & LLM FinOps Calculators (CodeBuild/GHA, EMR/Glue, FSx/EFS, Direct Connect/VPN, CloudFront Flat-Rate, Bedrock, NAT GW, EBS gp3):** https://gabhack.github.io/aws-cloud-tools/
+> - **88 Free AWS & LLM FinOps Calculators (Vercel/CF/Amplify, Upstash/Valkey, Dec 2026 LLMs, S3/R2/B2, Supabase/Neon/RDS, NAT GW, EBS gp3):** https://gabhack.github.io/aws-cloud-tools/
 > - **Interactive Tool Comparison & Savings Calculator:** https://gabhack.github.io/turingtec-agent-studio/compare/aws-finops-open-source-tools/
 > - **Open-Core AWS AI SaaS Terraform Starter (FastAPI + Bedrock + ECS Fargate Graviton):** https://github.com/gabhack/aws-ai-saas-terraform-starter
 
@@ -153,7 +153,7 @@ This repository ships with complete MCP registry manifests:
 
 ## Built by TuringTec Agent Studio
 
-- **80 Free Browser-Only AWS & LLM FinOps Calculators:** https://gabhack.github.io/aws-cloud-tools/
+- **88 Free Browser-Only AWS & LLM FinOps Calculators:** https://gabhack.github.io/aws-cloud-tools/
 - **AWS AI SaaS Terraform Starter (MIT Open-Core):** https://github.com/gabhack/aws-ai-saas-terraform-starter
 - **Interactive FinOps Tool Comparison & ROI Calculator:** https://gabhack.github.io/turingtec-agent-studio/compare/aws-finops-open-source-tools/
 - **Live 24/7 B2B AI Employees:** https://turingagentes.com/
