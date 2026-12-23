@@ -1,0 +1,101 @@
+name: "AWS & LLM FinOps Guard"
+description: "Zero-dependency AWS Cloud & Bedrock/LLM cost waste auditor with PR summaries, FinOps thresholds, Terraform remediation & SARIF."
+author: "TuringTec (Gabriel Nino)"
+branding:
+  icon: "dollar-sign"
+  color: "green"
+
+inputs:
+  snapshot-file:
+    description: "Path to AWS/LLM JSON snapshot to audit (leave empty to run the built-in sample audit)"
+    required: false
+    default: ""
+  license-key:
+    description: "Optional Gumroad Pro license key to unlock Terraform HCL remediation & SARIF 2.1.0 export"
+    required: false
+    default: ""
+  fail-on-waste-usd:
+    description: "Fail the CI job if detected monthly waste exceeds this USD amount (0 = never fail)"
+    required: false
+    default: "0"
+  sarif-output:
+    description: "Optional output path for SARIF 2.1.0 report (requires Pro license-key)"
+    required: false
+    default: ""
+
+outputs:
+  monthly-waste-usd:
+    description: "Estimated avoidable monthly cloud & LLM waste in USD"
+    value: ${{ steps.run-audit.outputs.monthly_waste }}
+  annual-waste-usd:
+    description: "Estimated avoidable annual cloud & LLM waste in USD"
+    value: ${{ steps.run-audit.outputs.annual_waste }}
+  findings-count:
+    description: "Total FinOps findings detected"
+    value: ${{ steps.run-audit.outputs.findings_count }}
+  report-path:
+    description: "Path to generated Markdown audit report"
+    value: ${{ steps.run-audit.outputs.report_path }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Run AWS & LLM FinOps Guard Audit
+      id: run-audit
+      shell: bash
+      env:
+        AWS_FINOPS_GUARD_LICENSE_KEY: ${{ inputs.license-key }}
+        INPUT_SNAPSHOT: ${{ inputs.snapshot-file }}
+        INPUT_FAIL_USD: ${{ inputs.fail-on-waste-usd }}
+        INPUT_SARIF: ${{ inputs.sarif-output }}
+      run: |
+        set -euo pipefail
+        export PYTHONPATH="${{ github.action_path }}:${PYTHONPATH:-}"
+        REPORT_MD="aws-finops-guard-report.md"
+        JSON_OUT="aws-finops-guard-result.json"
+
+        if [ -n "${INPUT_SNAPSHOT}" ]; then
+          python3 -m aws_finops_guard.cli audit "${INPUT_SNAPSHOT}" --json > "${JSON_OUT}"
+          if [ -n "${AWS_FINOPS_GUARD_LICENSE_KEY}" ]; then
+            python3 -m aws_finops_guard.cli audit "${INPUT_SNAPSHOT}" --remediate -o "${REPORT_MD}"
+          else
+            python3 -m aws_finops_guard.cli audit "${INPUT_SNAPSHOT}" -o "${REPORT_MD}"
+          fi
+          if [ -n "${INPUT_SARIF}" ] && [ -n "${AWS_FINOPS_GUARD_LICENSE_KEY}" ]; then
+            python3 -m aws_finops_guard.cli audit "${INPUT_SNAPSHOT}" --sarif -o "${INPUT_SARIF}"
+          fi
+        else
+          python3 -m aws_finops_guard.cli demo --json > "${JSON_OUT}"
+          if [ -n "${AWS_FINOPS_GUARD_LICENSE_KEY}" ]; then
+            python3 -m aws_finops_guard.cli demo --remediate -o "${REPORT_MD}"
+          else
+            python3 -m aws_finops_guard.cli demo -o "${REPORT_MD}"
+          fi
+          if [ -n "${INPUT_SARIF}" ] && [ -n "${AWS_FINOPS_GUARD_LICENSE_KEY}" ]; then
+            python3 -m aws_finops_guard.cli demo --sarif -o "${INPUT_SARIF}"
+          fi
+        fi
+
+        if [ -n "${GITHUB_STEP_SUMMARY:-}" ] && [ -f "${REPORT_MD}" ]; then
+          cat "${REPORT_MD}" >> "${GITHUB_STEP_SUMMARY}"
+        fi
+
+        python3 - <<'PY'
+        import json, os, sys
+        data = json.load(open("aws-finops-guard-result.json", encoding="utf-8"))
+        mo = float(data.get("estimated_monthly_savings_usd", 0.0))
+        yr = float(data.get("estimated_annual_savings_usd", 0.0))
+        cnt = len(data.get("findings", []))
+        gh_out = os.environ.get("GITHUB_OUTPUT")
+        if gh_out:
+            with open(gh_out, "a", encoding="utf-8") as f:
+                f.write(f"monthly_waste={mo:.2f}\n")
+                f.write(f"annual_waste={yr:.2f}\n")
+                f.write(f"findings_count={cnt}\n")
+                f.write("report_path=aws-finops-guard-report.md\n")
+        threshold = float(os.environ.get("INPUT_FAIL_USD", "0") or 0)
+        print(f"AWS FinOps Guard: {cnt} findings | ${mo:,.2f}/mo (${yr:,.2f}/yr) avoidable spend")
+        if threshold > 0 and mo > threshold:
+            print(f"::error::Monthly cloud/LLM waste (${mo:,.2f}) exceeds fail-on-waste-usd threshold (${threshold:,.2f})")
+            sys.exit(1)
+        PY

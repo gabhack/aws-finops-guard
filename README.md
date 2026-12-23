@@ -68,6 +68,22 @@ $ python3 -m aws_finops_guard.cli demo
 
 ---
 
+## GitHub Actions CI/CD Integration (Shift-Left PR Cost Gate)
+
+Drop `aws-finops-guard` directly into any GitHub Actions workflow to post an automated cost summary and optionally block PRs above your monthly waste threshold:
+
+```yaml
+- name: AWS & LLM FinOps Guard
+  uses: gabhack/aws-finops-guard@v1.1.0
+  with:
+    snapshot-file: ./infra/aws-snapshot.json # omit to run built-in demo
+    fail-on-waste-usd: "250"                 # optional CI cost gate
+    license-key: ${{ secrets.AWS_FINOPS_GUARD_LICENSE_KEY }} # Pro: unlocks --remediate + SARIF
+    sarif-output: finops.sarif
+```
+
+---
+
 ## Quick Start
 
 ```bash
