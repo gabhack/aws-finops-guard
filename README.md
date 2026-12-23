@@ -9,8 +9,9 @@
 Zero-dependency **Open-Core CLI & Model Context Protocol (MCP) Server** that audits AWS infrastructure snapshots and AI Agent / LLM token spend in seconds — locally, read-only, with **zero cloud credentials sent to any third party**.
 
 > **Try Our Free Browser-Only AWS & AI FinOps Tools (Zero Install · Zero Signup):**
-> - **100 Free AWS & LLM FinOps Calculators (Kafka/MSK/Redpanda, ClickHouse/Snowflake, H100/B200 GPU, Render/ECS, NAT GW, EBS gp3):** https://gabhack.github.io/aws-cloud-tools/
-> - **FinOps Certified Practitioner (FOCP) + FOCUS 1.2 Study Guide & AWS Scenarios (2027):** https://gabhack.github.io/cloudcert-lab/exams/finops-certified-practitioner-focus-1-2-guide-2027/
+> - **100 Free AWS & LLM FinOps Calculators (Kafka/MSK/Redpanda, ClickHouse/Snowflake, H100/B200 GPU, Render/ECS, NAT GW, EBS gp3):** https://gabrielnino.com/aws-cloud-tools/
+> - **Free 2027 PDF Playbook (48 Multi-Cloud Exam Hacks + 7 AWS/LLM FinOps Cost Fixes):** https://gabrielnino.com/free-kit/
+> - **FinOps Certified Practitioner (FOCP) + FOCUS 1.2 Study Guide & AWS Scenarios (2027):** https://gabrielnino.com/cloudcert-lab/exams/finops-certified-practitioner-focus-1-2-guide-2027/
 > - **Interactive Tool Comparison & Savings Calculator:** https://gabhack.github.io/turingtec-agent-studio/compare/aws-finops-open-source-tools/
 > - **Open-Core AWS AI SaaS Terraform Starter (FastAPI + Bedrock + ECS Fargate Graviton):** https://github.com/gabhack/aws-ai-saas-terraform-starter
 
@@ -81,6 +82,19 @@ Drop `aws-finops-guard` directly into any GitHub Actions workflow to post an aut
     license-key: ${{ secrets.AWS_FINOPS_GUARD_LICENSE_KEY }} # Pro: unlocks --remediate + SARIF
     sarif-output: finops.sarif
 ```
+
+---
+
+## VS Code & Cursor Extension (1-Command `.vsix` Install)
+
+Audit AWS JSON snapshots & LLM token waste directly inside **VS Code**, **Cursor**, or **Windsurf** — zero cloud credentials leave your machine:
+
+```bash
+curl -fsSLO https://github.com/gabhack/aws-finops-guard/releases/download/v1.1.0/aws-finops-guard-0.1.0.vsix
+code --install-extension aws-finops-guard-0.1.0.vsix
+```
+
+Then press `Cmd+Shift+P` (`Ctrl+Shift+P`) and run **`AWS FinOps Guard: Run Sample Cloud & LLM Waste Audit`** or **`AWS FinOps Guard: Audit Current JSON Snapshot`**.
 
 ---
 
@@ -170,11 +184,12 @@ This repository ships with complete MCP registry manifests:
 
 ## Built by TuringTec Agent Studio
 
-- **100 Free Browser-Only AWS & LLM FinOps Calculators:** https://gabhack.github.io/aws-cloud-tools/
-- **FinOps Certified Practitioner (FOCP) + FOCUS 1.2 Study Guide (2027):** https://gabhack.github.io/cloudcert-lab/exams/finops-certified-practitioner-focus-1-2-guide-2027/
-- **Building Production MCP Servers & AI Agents Handbook (Kindle $2.99 / KU $0):** https://www.amazon.com/dp/B0HTKF39YF
+- **100 Free Browser-Only AWS & LLM FinOps Calculators:** https://gabrielnino.com/aws-cloud-tools/
+- **Free 2027 48-Hack Multi-Cloud & AWS FinOps PDF Kit:** https://gabrielnino.com/free-kit/
+- **FinOps Certified Practitioner (FOCP) + FOCUS 1.2 Study Guide (2027):** https://gabrielnino.com/cloudcert-lab/exams/finops-certified-practitioner-focus-1-2-guide-2027/
+- **Building Production MCP Servers & AI Agents Handbook (Paperback / Kindle / KU $0):** https://www.amazon.com/dp/B0HVHRX4YP
 - **AWS AI SaaS Terraform Starter (MIT Open-Core):** https://github.com/gabhack/aws-ai-saas-terraform-starter
 - **Interactive FinOps Tool Comparison & ROI Calculator:** https://gabhack.github.io/turingtec-agent-studio/compare/aws-finops-open-source-tools/
 - **Live 24/7 B2B AI Employees:** https://turingagentes.com/
 - **Apify Dual-Mode MCP Server Suite:** https://github.com/gabhack/apify-cloud-mcp-suite
-- **Multi-Cloud & AI Certification Simulator (CloudCert Lab · 4,220 Qs):** https://gabhack.github.io/cloudcert-lab/
+- **Multi-Cloud & AI Certification Simulator (CloudCert Lab · 4,220 Qs):** https://gabrielnino.com/cloudcert-lab/
