@@ -9,7 +9,8 @@
 Zero-dependency **Open-Core CLI & Model Context Protocol (MCP) Server** that audits AWS infrastructure snapshots and AI Agent / LLM token spend in seconds — locally, read-only, with **zero cloud credentials sent to any third party**.
 
 > **Try Our Free Browser-Only AWS & AI FinOps Tools (Zero Install · Zero Signup):**
-> - **100 Free AWS & LLM FinOps Calculators (Pinecone/Qdrant/pgvector, Lightsail/Hetzner/DO, Vercel/CF/Amplify, S3/R2/B2, Dec 2026 LLMs, NAT GW, EBS gp3):** https://gabhack.github.io/aws-cloud-tools/
+> - **100 Free AWS & LLM FinOps Calculators (Kafka/MSK/Redpanda, ClickHouse/Snowflake, H100/B200 GPU, Render/ECS, NAT GW, EBS gp3):** https://gabhack.github.io/aws-cloud-tools/
+> - **FinOps Certified Practitioner (FOCP) + FOCUS 1.2 Study Guide & AWS Scenarios (2027):** https://gabhack.github.io/cloudcert-lab/exams/finops-certified-practitioner-focus-1-2-guide-2027/
 > - **Interactive Tool Comparison & Savings Calculator:** https://gabhack.github.io/turingtec-agent-studio/compare/aws-finops-open-source-tools/
 > - **Open-Core AWS AI SaaS Terraform Starter (FastAPI + Bedrock + ECS Fargate Graviton):** https://github.com/gabhack/aws-ai-saas-terraform-starter
 
@@ -27,7 +28,7 @@ Zero-dependency **Open-Core CLI & Model Context Protocol (MCP) Server** that aud
 | `--sarif` (SARIF 2.1.0) for GitHub Code Scanning & CI/CD gates | — | ✅ | ✅ |
 | 14-day offline license grace cache + CI/CD env var support | — | ✅ | ✅ |
 | Multi-seat team license + full B2B FinOps Agent Kit & SOP templates | — | — | ✅ |
-| **Get Access** | `git clone` below | [Unlock Pro ($49)](https://gabbler407.gumroad.com/) | [Unlock Team ($99)](https://gabbler407.gumroad.com/) |
+| **Get Access** | `git clone` below | [Unlock Pro ($49)](https://gabbler407.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=aws-finops-guard) | [Unlock Team ($99)](https://gabbler407.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=aws-finops-guard) |
 
 ---
 
@@ -154,6 +155,8 @@ This repository ships with complete MCP registry manifests:
 ## Built by TuringTec Agent Studio
 
 - **100 Free Browser-Only AWS & LLM FinOps Calculators:** https://gabhack.github.io/aws-cloud-tools/
+- **FinOps Certified Practitioner (FOCP) + FOCUS 1.2 Study Guide (2027):** https://gabhack.github.io/cloudcert-lab/exams/finops-certified-practitioner-focus-1-2-guide-2027/
+- **Building Production MCP Servers & AI Agents Handbook (Kindle $2.99 / KU $0):** https://www.amazon.com/dp/B0HTKF39YF
 - **AWS AI SaaS Terraform Starter (MIT Open-Core):** https://github.com/gabhack/aws-ai-saas-terraform-starter
 - **Interactive FinOps Tool Comparison & ROI Calculator:** https://gabhack.github.io/turingtec-agent-studio/compare/aws-finops-open-source-tools/
 - **Live 24/7 B2B AI Employees:** https://turingagentes.com/
