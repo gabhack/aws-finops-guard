@@ -1,0 +1,51 @@
+name: Package & Publish VS Code / Open VSX Extension
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish_openvsx:
+        description: "Publish to Open VSX Registry (requires OVSX_PAT secret)"
+        required: false
+        default: "false"
+        type: boolean
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  package-and-publish:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: vscode-extension
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run VS Code extension unit tests & syntax checks
+        run: |
+          npm test
+          npm run syntax-check
+
+      - name: Package .vsix artifact
+        run: npx --yes @vscode/vsce package --out aws-finops-guard.vsix
+
+      - name: Upload .vsix build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: aws-finops-guard-vsix
+          path: vscode-extension/aws-finops-guard.vsix
+
+      - name: Publish to Open VSX (Cursor / Windsurf / VSCodium)
+        if: ${{ secrets.OVSX_PAT != '' && (github.event_name == 'release' || inputs.publish_openvsx == true) }}
+        env:
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
+        run: npx --yes ovsx publish aws-finops-guard.vsix -p "$OVSX_PAT"

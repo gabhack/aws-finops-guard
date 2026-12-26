@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-15803d?style=for-the-badge)](./LICENSE)
 [![MCP stdio](https://img.shields.io/badge/MCP-stdio%20Server-1c69d4?style=for-the-badge)](https://modelcontextprotocol.io/)
 [![Zero Dependencies](https://img.shields.io/badge/Python-3.10%2B%20Zero%20Deps-059669?style=for-the-badge)](#quick-start)
-[![TuringTec Agent Studio](https://img.shields.io/badge/Live%20Demo-TuringTec%20Studio-4f46e5?style=for-the-badge)](https://gabhack.github.io/turingtec-agent-studio/)
+[![Turing Agentes](https://img.shields.io/badge/Live%20Demo-Turing%20Agentes-4f46e5?style=for-the-badge)](https://turingagentes.com/)
 
 Zero-dependency **Open-Core CLI & Model Context Protocol (MCP) Server** that audits AWS infrastructure snapshots and AI Agent / LLM token spend in seconds — locally, read-only, with **zero cloud credentials sent to any third party**.
 
@@ -85,13 +85,13 @@ Drop `aws-finops-guard` directly into any GitHub Actions workflow to post an aut
 
 ---
 
-## VS Code & Cursor Extension (1-Command `.vsix` Install)
+## VS Code, Cursor & Windsurf Extension (1-Command `.vsix` Install)
 
-Audit AWS JSON snapshots & LLM token waste directly inside **VS Code**, **Cursor**, or **Windsurf** — zero cloud credentials leave your machine:
+Audit AWS JSON snapshots & LLM token waste directly inside **VS Code**, **Cursor**, or **Windsurf** — zero cloud credentials leave your machine (source in [`vscode-extension/`](./vscode-extension/)):
 
 ```bash
 curl -fsSLO https://github.com/gabhack/aws-finops-guard/releases/download/v1.1.0/aws-finops-guard-0.1.0.vsix
-code --install-extension aws-finops-guard-0.1.0.vsix
+code --install-extension aws-finops-guard-0.1.0.vsix   # or: cursor --install-extension aws-finops-guard-0.1.0.vsix
 ```
 
 Then press `Cmd+Shift+P` (`Ctrl+Shift+P`) and run **`AWS FinOps Guard: Run Sample Cloud & LLM Waste Audit`** or **`AWS FinOps Guard: Audit Current JSON Snapshot`**.

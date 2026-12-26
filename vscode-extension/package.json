@@ -1,0 +1,68 @@
+{
+  "name": "aws-finops-guard",
+  "displayName": "AWS & AI FinOps Guard — Cloud Cost & LLM Token Waste Auditor",
+  "description": "Local, zero-dependency AWS Cloud & LLM/Bedrock FinOps waste auditor. Detect EBS, NAT Gateway, EIP, RDS, and AI token waste inside VS Code with zero credentials leaving your machine.",
+  "version": "0.1.0",
+  "publisher": "turingtec",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Visualization",
+    "Other"
+  ],
+  "keywords": [
+    "aws",
+    "finops",
+    "aws-cost-optimization",
+    "cloud-finops",
+    "cloud-cost",
+    "finops-as-code",
+    "terraform",
+    "cloudformation",
+    "infracost-alternative",
+    "idle-resources",
+    "rightsizing",
+    "devops",
+    "bedrock",
+    "llm",
+    "openai",
+    "gemini",
+    "ebs",
+    "rds",
+    "nat-gateway",
+    "cost-optimization"
+  ],
+  "homepage": "https://gabrielnino.com/aws-cloud-tools/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gabhack/aws-finops-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gabhack/aws-finops-guard/issues"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onCommand:awsFinopsGuard.runDemoAudit",
+    "onCommand:awsFinopsGuard.auditActiveJson"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "awsFinopsGuard.runDemoAudit",
+        "title": "AWS FinOps Guard: Run Sample Cloud & LLM Waste Audit"
+      },
+      {
+        "command": "awsFinopsGuard.auditActiveJson",
+        "title": "AWS FinOps Guard: Audit Current JSON Snapshot"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node test/test_auditor.js",
+    "syntax-check": "node -c auditor.js && node -c extension.js"
+  }
+}
