@@ -34,7 +34,13 @@
     "ebs",
     "rds",
     "nat-gateway",
-    "cost-optimization"
+    "cost-optimization",
+    "cursor",
+    "windsurf",
+    "vscodium",
+    "open-vsx",
+    "ai-coding",
+    "mcp"
   ],
   "homepage": "https://gabrielnino.com/aws-cloud-tools/",
   "repository": {
