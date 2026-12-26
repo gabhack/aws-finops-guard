@@ -5,7 +5,7 @@
 - Repository: https://github.com/gabhack/aws-finops-guard
 - Live Interactive Sandbox & Storefront: https://gabhack.github.io/turingtec-agent-studio/
 - Live B2B AI Agents Platform: https://turingagentes.com/
-- Pro Bundle & Self-Hosted Kits ($39–$99): https://gabbler407.gumroad.com/
+- Pro Individual ($19 Launch Price, Reg. $49) & Team / Self-Hosted Kits ($49 Launch, Reg. $99): https://gabbler407.gumroad.com/
 
 ## Instant Quickstart (Zero Cloud Credentials Required)
 ```bash

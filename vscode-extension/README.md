@@ -79,16 +79,17 @@ Stop cloud bill shock before your infrastructure or AI agents hit production. **
 
 ---
 
-## Unlock Pro ($49 One-Time)
+## Unlock Pro — $19 Launch Price (Reg. $49) · Team $49 Launch (Reg. $99)
 
 Need automated remediation and CI/CD enforcement?
 
+- **Pro Individual:** `$19` Launch Price (Reg. `$49`, one-time) · **Team / Business-in-a-Box:** `$49` Launch (Reg. `$99`, one-time)
 - **Terraform HCL Auto-Fix Patches** for every finding
 - **Copy-paste AWS CLI Cleanup Commands**
 - **SARIF 2.1.0 Export** for GitHub Code Scanning & PR FinOps gates
 - **CLI + MCP Server** for Claude Desktop, Cursor & VS Code
 
-[Unlock Terraform HCL Auto-Fix & CI/CD SARIF Pro License ($49)](https://gabbler407.gumroad.com/)
+[Unlock Terraform HCL Auto-Fix & CI/CD SARIF Pro License ($19 Launch Price · Reg. $49)](https://gabbler407.gumroad.com/)
 
 ---
 
