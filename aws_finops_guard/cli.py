@@ -47,7 +47,7 @@ def cmd_audit(args: argparse.Namespace) -> int:
 
     if not wants_pro:
         print(
-            f"[TIP] Unlock Terraform HCL auto-remediation & CI/CD SARIF export for $19 Launch Price (Reg. $49) -> {GUMROAD_CHECKOUT_URL}",
+            f"[TIP] Unlock Terraform HCL auto-remediation & CI/CD SARIF export for $7 One-Time (Reg. $49) -> {GUMROAD_CHECKOUT_URL} | 48h Async Audit ($99) -> https://gabrielnino.com/finops-audit/",
             file=sys.stderr,
         )
     return 0

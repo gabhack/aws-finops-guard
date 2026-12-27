@@ -2,7 +2,7 @@
   "name": "aws-finops-guard",
   "displayName": "AWS & AI FinOps Guard — Cloud Cost & LLM Token Waste Auditor",
   "description": "Local, zero-dependency AWS Cloud & LLM/Bedrock FinOps waste auditor. Detect EBS, NAT Gateway, EIP, RDS, and AI token waste inside VS Code with zero credentials leaving your machine.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "publisher": "turingtec",
   "license": "MIT",
   "icon": "icon.png",

@@ -89,6 +89,8 @@ function testReportsAndEscaping() {
   assert.ok(md.includes("$510.75 USD/mo"), "Markdown missing monthly savings");
   assert.ok(md.includes("$6,129.00 USD/yr"), "Markdown missing annual savings");
   assert.ok(md.includes(GUMROAD_PRO_URL), "Markdown missing Gumroad Pro URL");
+  assert.ok(md.includes("$7 One-Time"), "Markdown missing $7 Pro price");
+  assert.ok(!md.includes("$19"), "Markdown still contains outdated $19 price");
 
   const html = renderWebviewHtml(
     { ...result, account_alias: "<script>alert(1)</script>" },
@@ -97,6 +99,8 @@ function testReportsAndEscaping() {
   assert.ok(!html.includes("<script>alert(1)</script>"), "HTML did not escape account_alias");
   assert.ok(html.includes("&lt;script&gt;alert(1)&lt;/script&gt;"), "HTML missing escaped string");
   assert.ok(html.includes("Unlock Terraform HCL Auto-Fix"), "Webview missing Pro CTA");
+  assert.ok(html.includes("Unlock Pro ($7)"), "Webview missing $7 top Pro CTA");
+  assert.ok(!html.includes("$19"), "Webview still contains outdated $19 price");
 }
 
 testSampleSnapshot();

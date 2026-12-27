@@ -288,7 +288,7 @@ function renderMarkdownReport(result) {
   lines.push(
     "",
     "---",
-    `> **Unlock Terraform HCL Auto-Fix & CI/CD SARIF Pro License ($19 Launch Price · Reg. $49):** ${GUMROAD_PRO_URL}`,
+    `> **Unlock Terraform HCL Auto-Fix & CI/CD SARIF Pro License ($7 One-Time · Reg. $49):** ${GUMROAD_PRO_URL} | **48h Async AWS & LLM FinOps Audit ($99):** https://gabrielnino.com/finops-audit/`,
     ""
   );
   return lines.join("\n");
@@ -492,7 +492,7 @@ function renderWebviewHtml(result, sourceLabel) {
     </div>
     <div class="actions">
       <button class="btn-secondary" id="copyMdBtn">Copy Markdown Report</button>
-      <button class="btn-primary" id="unlockProTopBtn">Unlock Pro ($19 Launch) &rarr;</button>
+      <button class="btn-primary" id="unlockProTopBtn">Unlock Pro ($7) &rarr;</button>
     </div>
   </div>
 
@@ -531,11 +531,11 @@ function renderWebviewHtml(result, sourceLabel) {
       <h2>Automate Fixes with Terraform HCL Patches &amp; CI/CD SARIF</h2>
       <p>
         Unlock ready-to-apply Terraform HCL auto-fix patches, copy-paste AWS CLI cleanup commands,
-        and GitHub Code Scanning SARIF 2.1.0 export with a one-time $19 Launch Price Pro License (Reg. $49; Team $49 Launch, Reg. $99).
+        and GitHub Code Scanning SARIF 2.1.0 export with a one-time $7 Pro License (Reg. $49) — or book a 48h Async AWS &amp; LLM FinOps Audit ($99) at gabrielnino.com/finops-audit.
       </p>
     </div>
     <button class="btn-primary" id="unlockProBtn">
-      Unlock Terraform HCL Auto-Fix &amp; CI/CD SARIF Pro License ($19 Launch · Reg. $49)
+      Unlock Terraform HCL Auto-Fix &amp; CI/CD SARIF Pro License ($7 One-Time · Reg. $49)
     </button>
   </div>
 

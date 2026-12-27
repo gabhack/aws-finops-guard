@@ -73,23 +73,25 @@ Stop cloud bill shock before your infrastructure or AI agents hit production. **
 ### Related Free Tools & Open-Source Ecosystem
 - **Free 2027 48-Hack Multi-Cloud & AWS FinOps PDF Kit:** [Download Instant PDF ($0)](https://gabrielnino.com/free-kit/)
 - **100 Free AWS & LLM FinOps Calculators (No Signup):** [gabrielnino.com/aws-cloud-tools](https://gabrielnino.com/aws-cloud-tools/)
+- **48h Async AWS & LLM FinOps Audit ($99 Flat):** [gabrielnino.com/finops-audit](https://gabrielnino.com/finops-audit/) ([Direct Gumroad Checkout →](https://gabbler407.gumroad.com/l/aws-finops-audit-99))
 - **CLI & Python Open-Core Engine + GitHub Action:** [github.com/gabhack/aws-finops-guard](https://github.com/gabhack/aws-finops-guard)
-- **Preparing for AWS / Azure / GCP / CompTIA Certifications?** [CloudCert Lab — 4,220 Multi-Cloud & AI Practice Scenarios](https://gabrielnino.com/cloudcert-lab/)
-- **Live 24/7 B2B AI Employees:** [Turing Agentes](https://turingagentes.com/)
+- **Preparing for AWS / Azure / GCP / CompTIA Certifications?** [CloudCert Lab — 4,220 Scenarios (Pro $3.99)](https://gabrielnino.com/cloudcert-lab/)
+- **Workshops, MCP Sprints & Live Ecosystem:** [gabrielnino.com](https://gabrielnino.com/) · [Taller IA](https://gabrielnino.com/taller-ia/) · [MCP Sprints](https://gabrielnino.com/sprints/) · [Turing Agentes](https://turingagentes.com/)
 
 ---
 
-## Unlock Pro — $19 Launch Price (Reg. $49) · Team $49 Launch (Reg. $99)
+## Unlock Pro — $7 One-Time (Reg. $49) · 48h Async Audit ($99)
 
 Need automated remediation and CI/CD enforcement?
 
-- **Pro Individual:** `$19` Launch Price (Reg. `$49`, one-time) · **Team / Business-in-a-Box:** `$49` Launch (Reg. `$99`, one-time)
+- **Pro License (`$7` One-Time · Reg. `$49`):** Instant Gumroad license key with 14-day offline grace cache
 - **Terraform HCL Auto-Fix Patches** for every finding
 - **Copy-paste AWS CLI Cleanup Commands**
 - **SARIF 2.1.0 Export** for GitHub Code Scanning & PR FinOps gates
 - **CLI + MCP Server** for Claude Desktop, Cursor & VS Code
+- **Done-For-You 48h Async AWS & LLM FinOps Audit (`$99`):** Hand-reviewed cost reduction blueprint with copy-paste Terraform PRs ([Details](https://gabrielnino.com/finops-audit/) · [Book Now →](https://gabbler407.gumroad.com/l/aws-finops-audit-99))
 
-[Unlock Terraform HCL Auto-Fix & CI/CD SARIF Pro License ($19 Launch Price · Reg. $49)](https://gabbler407.gumroad.com/l/aws-finops-guard-pro?utm_source=vscode&utm_medium=readme)
+[Unlock Terraform HCL Auto-Fix & CI/CD SARIF Pro License ($7 One-Time · Reg. $49)](https://gabbler407.gumroad.com/l/aws-finops-guard-pro?utm_source=vscode&utm_medium=readme)
 
 ---
 

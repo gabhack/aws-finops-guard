@@ -2,6 +2,17 @@
 
 All notable changes to the **AWS & AI FinOps Guard** VS Code extension will be documented in this file.
 
+## [0.1.2] - 2026-12-27
+
+### Changed
+- Synced Pro License impulse pricing to **`$7` USD One-Time** (Reg. `$49`) across Webview CTA, Markdown export, and extension documentation (`https://gabbler407.gumroad.com/l/aws-finops-guard-pro`).
+- Added link to the **48h Async AWS & LLM FinOps Audit (`$99`)** (`https://gabrielnino.com/finops-audit/`).
+
+## [0.1.1] - 2026-12-27
+
+### Changed
+- Wired direct Gumroad checkout URL and added Cursor, Windsurf, VSCodium, Open VSX, and MCP discovery keywords.
+
 ## [0.1.0] - 2026-11-26
 
 ### Added

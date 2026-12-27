@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "aws-finops-guard"
-version = "0.1.0"
+version = "1.1.2"
 description = "Open-Core AWS Cloud & LLM/Bedrock FinOps Guardrails CLI + MCP Server (stdio) with Terraform Auto-Remediation"
 readme = "README.md"
 license = { text = "MIT" }
@@ -24,6 +24,7 @@ dependencies = []
 aws-finops-guard = "aws_finops_guard.cli:main"
 
 [project.urls]
-Homepage = "https://gabhack.github.io/turingtec-agent-studio/"
+Homepage = "https://gabrielnino.com/aws-cloud-tools/"
 Repository = "https://github.com/gabhack/aws-finops-guard"
-"Pro License" = "https://gabbler407.gumroad.com/"
+"Pro License ($7)" = "https://gabbler407.gumroad.com/l/aws-finops-guard-pro"
+"48h Async Audit ($99)" = "https://gabrielnino.com/finops-audit/"

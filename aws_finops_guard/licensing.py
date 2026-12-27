@@ -33,7 +33,7 @@ def verify_license_remote(license_key: str, product_id: str | None = None, incre
     req = urllib.request.Request(
         "https://api.gumroad.com/v2/licenses/verify",
         data=data,
-        headers={"Content-Type": "application/x-www-form-urlencoded", "User-Agent": "aws-finops-guard/0.1.0"},
+        headers={"Content-Type": "application/x-www-form-urlencoded", "User-Agent": "aws-finops-guard/1.1.2"},
         method="POST",
     )
     with urllib.request.urlopen(req, timeout=10) as resp:
@@ -76,4 +76,4 @@ def has_active_pro_license() -> tuple[bool, str]:
                 return (True, "Re-verified Pro license via Gumroad API")
         except Exception:
             pass
-    return (False, f"Pro feature locked. Unlock Terraform auto-remediation & SARIF export at {GUMROAD_CHECKOUT_URL}")
+    return (False, f"Pro feature locked. Unlock Terraform auto-remediation & SARIF export ($7 one-time) at {GUMROAD_CHECKOUT_URL}")

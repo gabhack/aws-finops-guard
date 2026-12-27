@@ -3,9 +3,10 @@
 > Zero-dependency Python CLI, stdio MCP Server (Claude Desktop / Cursor / Windsurf), GitHub Action (SARIF), and VS Code Extension that detects AWS Cloud waste (unattached EBS, idle NAT Gateways, unassociated Elastic IPs, over-provisioned RDS/EC2) and LLM/Bedrock token spend leaks locally with zero credentials leaving your machine.
 
 - Repository: https://github.com/gabhack/aws-finops-guard
-- Live Interactive Sandbox & Storefront: https://gabhack.github.io/turingtec-agent-studio/
+- Gabriel Niño Hub & Ecosystem: https://gabrielnino.com/
+- 48h Async AWS & LLM FinOps Audit ($99): https://gabrielnino.com/finops-audit/ (Checkout: https://gabbler407.gumroad.com/l/aws-finops-audit-99)
 - Live B2B AI Agents Platform: https://turingagentes.com/
-- Pro Individual ($19 Launch Price, Reg. $49) & Team / Self-Hosted Kits ($49 Launch, Reg. $99): https://gabbler407.gumroad.com/
+- Pro License ($7 One-Time, Reg. $49): https://gabbler407.gumroad.com/l/aws-finops-guard-pro
 
 ## Instant Quickstart (Zero Cloud Credentials Required)
 ```bash
@@ -22,4 +23,6 @@ python3 -m aws_finops_guard --demo
 ## Related TuringTec Open-Core Projects
 - [TuringTec Agent Studio (EN + ES Demos & ROI Calculators)](https://gabhack.github.io/turingtec-agent-studio/)
 - [Apify Cloud & FinOps MCP Suite (3 Dual-Mode MCP Servers)](https://github.com/gabhack/apify-cloud-mcp-suite)
-- [CloudCert Lab (11 AWS/Azure/GCP Cert Simulators · 2,860 Scenarios)](https://gabhack.github.io/cloudcert-lab/)
+- [CloudCert Lab (16 Certs · 4,220 Scenarios · Pro $3.99)](https://gabrielnino.com/cloudcert-lab/)
+- [100 Free AWS & LLM FinOps Calculators](https://gabrielnino.com/aws-cloud-tools/)
+- [Live AI Workshops](https://gabrielnino.com/taller-ia/) · [MCP Sprints](https://gabrielnino.com/sprints/)

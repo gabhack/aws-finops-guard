@@ -9,7 +9,7 @@ startCommand:
       licenseKey:
         type: string
         title: Gumroad Pro License Key (Optional)
-        description: Optional Gumroad Pro ($19 Launch Price, Reg. $49) or Team ($49 Launch, Reg. $99) license key to unlock Terraform HCL auto-remediation and CI/CD SARIF 2.1.0 export. Leave blank for the Free Read-Only Open-Core tier.
+        description: Optional Gumroad Pro ($7 One-Time, Reg. $49) license key to unlock Terraform HCL auto-remediation and CI/CD SARIF 2.1.0 export. Leave blank for the Free Read-Only Open-Core tier.
   commandFunction:
     # A JS function that produces the CLI command based on the given config to start the MCP on stdio.
     |-

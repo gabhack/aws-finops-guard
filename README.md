@@ -10,12 +10,13 @@ Zero-dependency **Open-Core CLI & Model Context Protocol (MCP) Server** that aud
 
 [![AWS & AI FinOps Guard VS Code / Cursor Extension Demo — $510.75/mo ($6,129/yr) Detected Savings](./docs/demo-webview.png)](https://gabbler407.gumroad.com/l/aws-finops-guard-pro?utm_source=github&utm_medium=readme_hero&utm_campaign=aws-finops-guard)
 
-> **1-Command VS Code / Cursor / Windsurf Install (`v0.1.1`):**
+> **1-Command VS Code / Cursor / Windsurf Install (`v0.1.2`):**
 > ```bash
 > curl -fsSLO https://github.com/gabhack/aws-finops-guard/releases/latest/download/aws-finops-guard.vsix && code --install-extension aws-finops-guard.vsix
 > ```
 
 > **Try Our Free Browser-Only AWS & AI FinOps Tools (Zero Install · Zero Signup):**
+> - **48h Async AWS & LLM FinOps Audit (`$99` Flat — Done-For-You Cost Blueprint + Terraform PRs):** https://gabrielnino.com/finops-audit/ ([Direct Checkout →](https://gabbler407.gumroad.com/l/aws-finops-audit-99))
 > - **100 Free AWS & LLM FinOps Calculators (Kafka/MSK/Redpanda, ClickHouse/Snowflake, H100/B200 GPU, Render/ECS, NAT GW, EBS gp3):** https://gabrielnino.com/aws-cloud-tools/
 > - **Free 2027 PDF Playbook (48 Multi-Cloud Exam Hacks + 7 AWS/LLM FinOps Cost Fixes):** https://gabrielnino.com/free-kit/
 > - **FinOps Certified Practitioner (FOCP) + FOCUS 1.2 Study Guide & AWS Scenarios (2027):** https://gabrielnino.com/cloudcert-lab/exams/finops-certified-practitioner-focus-1-2-guide-2027/
@@ -24,9 +25,9 @@ Zero-dependency **Open-Core CLI & Model Context Protocol (MCP) Server** that aud
 
 ---
 
-## Tier Comparison: Free Open-Core vs Pro ($19 Launch · Reg. $49) vs Business-in-a-Box ($49 Launch · Reg. $99)
+## Tier Comparison: Free Open-Core vs Pro License ($7 One-Time · Reg. $49) vs 48h Async FinOps Audit ($99)
 
-| Capability | Free Open-Core (`$0`) | Pro Individual (`$19` Launch Price · Reg. `$49`) | Business-in-a-Box / Team (`$49` Launch · Reg. `$99`) |
+| Capability | Free Open-Core (`$0`) | Pro License (`$7` One-Time · Reg. `$49`) | 48h Async AWS & LLM FinOps Audit (`$99`) |
 |---|:---:|:---:|:---:|
 | Read-only AWS & LLM/Bedrock waste audit (7 core rules) | ✅ | ✅ | ✅ |
 | Local `stdio` MCP Server for Claude Desktop, Cursor & VS Code | ✅ | ✅ | ✅ |
@@ -35,8 +36,8 @@ Zero-dependency **Open-Core CLI & Model Context Protocol (MCP) Server** that aud
 | Copy-paste AWS CLI cleanup commands & Executive Markdown Report | — | ✅ | ✅ |
 | `--sarif` (SARIF 2.1.0) for GitHub Code Scanning & CI/CD gates | — | ✅ | ✅ |
 | 14-day offline license grace cache + CI/CD env var support | — | ✅ | ✅ |
-| Multi-seat team license + full B2B FinOps Agent Kit & SOP templates | — | — | ✅ |
-| **Get Access** | `git clone` below | [Unlock Pro ($19 Launch · Reg. $49)](https://gabbler407.gumroad.com/l/aws-finops-guard-pro?utm_source=github&utm_medium=readme&utm_campaign=aws-finops-guard) | [Unlock Team ($49 Launch · Reg. $99)](https://gabbler407.gumroad.com/l/aws-finops-guard-pro?utm_source=github&utm_medium=readme&utm_campaign=aws-finops-guard) |
+| Senior Architect manual review of your real AWS/LLM bill + PR-ready savings roadmap in 48h | — | — | ✅ |
+| **Get Access** | `git clone` below | [Unlock Pro ($7 One-Time · Reg. $49)](https://gabbler407.gumroad.com/l/aws-finops-guard-pro?utm_source=github&utm_medium=readme&utm_campaign=aws-finops-guard) | [Book 48h Async Audit ($99)](https://gabrielnino.com/finops-audit/) · [Checkout →](https://gabbler407.gumroad.com/l/aws-finops-audit-99) |
 
 ---
 
@@ -61,7 +62,7 @@ $ python3 -m aws_finops_guard.cli demo
 +----------------+----------+-------------------------------------------+-------------+
 | TOTAL ESTIMATED SAVINGS: $510.75 USD/mo ($6,129.00 USD/yr)                          |
 +-------------------------------------------------------------------------------------+
-[TIP] Unlock Terraform HCL auto-remediation & CI/CD SARIF export for $19 Launch Price (Reg. $49) -> https://gabbler407.gumroad.com/l/aws-finops-guard-pro
+[TIP] Unlock Terraform HCL auto-remediation & CI/CD SARIF export for $7 One-Time (Reg. $49) -> https://gabbler407.gumroad.com/l/aws-finops-guard-pro | 48h Async Audit ($99) -> https://gabrielnino.com/finops-audit/
 ```
 
 ---
@@ -82,7 +83,7 @@ Drop `aws-finops-guard` directly into any GitHub Actions workflow to post an aut
 
 ```yaml
 - name: AWS & LLM FinOps Guard
-  uses: gabhack/aws-finops-guard@v1.1.0
+  uses: gabhack/aws-finops-guard@v1.1.2
   with:
     snapshot-file: ./infra/aws-snapshot.json # omit to run built-in demo
     fail-on-waste-usd: "250"                 # optional CI cost gate
@@ -189,14 +190,17 @@ This repository ships with complete MCP registry manifests:
 
 ---
 
-## Built by TuringTec Agent Studio
+## Built by Gabriel Niño · Ecosystem & Engineering Services
 
+- **Main Hub (42 KDP Books, Blog & Open-Source Tools):** https://gabrielnino.com/
+- **48h Async AWS & LLM FinOps Audit (`$99` Flat):** https://gabrielnino.com/finops-audit/ ([Checkout →](https://gabbler407.gumroad.com/l/aws-finops-audit-99))
+- **Live AI & MCP Engineering Workshops:** https://gabrielnino.com/taller-ia/
+- **Custom MCP & Cloud Architecture Sprints:** https://gabrielnino.com/sprints/
 - **100 Free Browser-Only AWS & LLM FinOps Calculators:** https://gabrielnino.com/aws-cloud-tools/
 - **Free 2027 48-Hack Multi-Cloud & AWS FinOps PDF Kit:** https://gabrielnino.com/free-kit/
 - **FinOps Certified Practitioner (FOCP) + FOCUS 1.2 Study Guide (2027):** https://gabrielnino.com/cloudcert-lab/exams/finops-certified-practitioner-focus-1-2-guide-2027/
-- **Building Production MCP Servers & AI Agents Handbook (Paperback / Kindle / KU $0):** https://www.amazon.com/dp/B0HVHRX4YP
+- **Multi-Cloud & AI Certification Simulator (CloudCert Lab · 4,220 Qs · Pro `$3.99`):** https://gabrielnino.com/cloudcert-lab/
+- **Building Production MCP Servers & AI Agents Handbook (Paperback / Kindle / KU `$0`):** https://www.amazon.com/dp/B0HVHRX4YP
 - **AWS AI SaaS Terraform Starter (MIT Open-Core):** https://github.com/gabhack/aws-ai-saas-terraform-starter
-- **Interactive FinOps Tool Comparison & ROI Calculator:** https://gabhack.github.io/turingtec-agent-studio/compare/aws-finops-open-source-tools/
-- **Live 24/7 B2B AI Employees:** https://turingagentes.com/
 - **Apify Dual-Mode MCP Server Suite:** https://github.com/gabhack/apify-cloud-mcp-suite
-- **Multi-Cloud & AI Certification Simulator (CloudCert Lab · 4,220 Qs):** https://gabrielnino.com/cloudcert-lab/
+- **Live 24/7 B2B AI Employees:** https://turingagentes.com/
