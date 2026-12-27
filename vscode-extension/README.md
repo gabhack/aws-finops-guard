@@ -89,7 +89,7 @@ Need automated remediation and CI/CD enforcement?
 - **SARIF 2.1.0 Export** for GitHub Code Scanning & PR FinOps gates
 - **CLI + MCP Server** for Claude Desktop, Cursor & VS Code
 
-[Unlock Terraform HCL Auto-Fix & CI/CD SARIF Pro License ($19 Launch Price · Reg. $49)](https://gabbler407.gumroad.com/)
+[Unlock Terraform HCL Auto-Fix & CI/CD SARIF Pro License ($19 Launch Price · Reg. $49)](https://gabbler407.gumroad.com/l/aws-finops-guard-pro?utm_source=vscode&utm_medium=readme)
 
 ---
 

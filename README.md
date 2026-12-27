@@ -29,7 +29,7 @@ Zero-dependency **Open-Core CLI & Model Context Protocol (MCP) Server** that aud
 | `--sarif` (SARIF 2.1.0) for GitHub Code Scanning & CI/CD gates | — | ✅ | ✅ |
 | 14-day offline license grace cache + CI/CD env var support | — | ✅ | ✅ |
 | Multi-seat team license + full B2B FinOps Agent Kit & SOP templates | — | — | ✅ |
-| **Get Access** | `git clone` below | [Unlock Pro ($19 Launch · Reg. $49)](https://gabbler407.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=aws-finops-guard) | [Unlock Team ($49 Launch · Reg. $99)](https://gabbler407.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=aws-finops-guard) |
+| **Get Access** | `git clone` below | [Unlock Pro ($19 Launch · Reg. $49)](https://gabbler407.gumroad.com/l/aws-finops-guard-pro?utm_source=github&utm_medium=readme&utm_campaign=aws-finops-guard) | [Unlock Team ($49 Launch · Reg. $99)](https://gabbler407.gumroad.com/l/aws-finops-guard-pro?utm_source=github&utm_medium=readme&utm_campaign=aws-finops-guard) |
 
 ---
 
@@ -54,7 +54,7 @@ $ python3 -m aws_finops_guard.cli demo
 +----------------+----------+-------------------------------------------+-------------+
 | TOTAL ESTIMATED SAVINGS: $510.75 USD/mo ($6,129.00 USD/yr)                          |
 +-------------------------------------------------------------------------------------+
-[TIP] Unlock Terraform HCL auto-remediation & CI/CD SARIF export for $19 Launch Price (Reg. $49) -> https://gabbler407.gumroad.com/
+[TIP] Unlock Terraform HCL auto-remediation & CI/CD SARIF export for $19 Launch Price (Reg. $49) -> https://gabbler407.gumroad.com/l/aws-finops-guard-pro
 ```
 
 ---

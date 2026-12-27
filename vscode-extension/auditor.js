@@ -6,7 +6,7 @@
  * with zero Python installation and zero cloud credentials leaving the workstation.
  */
 
-const GUMROAD_PRO_URL = "https://gabbler407.gumroad.com/";
+const GUMROAD_PRO_URL = "https://gabbler407.gumroad.com/l/aws-finops-guard-pro";
 
 const LLM_PRICING_PER_1M = {
   "claude-3-5-sonnet": { input: 3.0, output: 15.0, tier: "premium" },

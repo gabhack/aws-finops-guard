@@ -16,8 +16,8 @@ from pathlib import Path
 from typing import Any
 
 LICENSE_FILE = Path.home() / ".config" / "aws-finops-guard" / "license.json"
-GUMROAD_PRODUCT_ID = os.environ.get("AWS_FINOPS_GUMROAD_PRODUCT_ID", "aws-finops-guard-pro")
-GUMROAD_CHECKOUT_URL = "https://gabbler407.gumroad.com/"
+GUMROAD_PRODUCT_ID = os.environ.get("AWS_FINOPS_GUMROAD_PRODUCT_ID", "jZO11yUyuYuE3aDe9C7JgQ==")
+GUMROAD_CHECKOUT_URL = "https://gabbler407.gumroad.com/l/aws-finops-guard-pro"
 OFFLINE_GRACE_DAYS = 14
 
 
