@@ -90,8 +90,8 @@ Drop `aws-finops-guard` directly into any GitHub Actions workflow to post an aut
 Audit AWS JSON snapshots & LLM token waste directly inside **VS Code**, **Cursor**, or **Windsurf** — zero cloud credentials leave your machine (source in [`vscode-extension/`](./vscode-extension/)):
 
 ```bash
-curl -fsSLO https://github.com/gabhack/aws-finops-guard/releases/download/v1.1.0/aws-finops-guard-0.1.0.vsix
-code --install-extension aws-finops-guard-0.1.0.vsix   # or: cursor --install-extension aws-finops-guard-0.1.0.vsix
+curl -fsSLO https://github.com/gabhack/aws-finops-guard/releases/latest/download/aws-finops-guard.vsix
+code --install-extension aws-finops-guard.vsix   # or: cursor --install-extension aws-finops-guard.vsix
 ```
 
 Then press `Cmd+Shift+P` (`Ctrl+Shift+P`) and run **`AWS FinOps Guard: Run Sample Cloud & LLM Waste Audit`** or **`AWS FinOps Guard: Audit Current JSON Snapshot`**.
