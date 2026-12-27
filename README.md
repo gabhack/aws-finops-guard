@@ -8,6 +8,13 @@
 
 Zero-dependency **Open-Core CLI & Model Context Protocol (MCP) Server** that audits AWS infrastructure snapshots and AI Agent / LLM token spend in seconds — locally, read-only, with **zero cloud credentials sent to any third party**.
 
+[![AWS & AI FinOps Guard VS Code / Cursor Extension Demo — $510.75/mo ($6,129/yr) Detected Savings](./docs/demo-webview.png)](https://gabbler407.gumroad.com/l/aws-finops-guard-pro?utm_source=github&utm_medium=readme_hero&utm_campaign=aws-finops-guard)
+
+> **1-Command VS Code / Cursor / Windsurf Install (`v0.1.1`):**
+> ```bash
+> curl -fsSLO https://github.com/gabhack/aws-finops-guard/releases/latest/download/aws-finops-guard.vsix && code --install-extension aws-finops-guard.vsix
+> ```
+
 > **Try Our Free Browser-Only AWS & AI FinOps Tools (Zero Install · Zero Signup):**
 > - **100 Free AWS & LLM FinOps Calculators (Kafka/MSK/Redpanda, ClickHouse/Snowflake, H100/B200 GPU, Render/ECS, NAT GW, EBS gp3):** https://gabrielnino.com/aws-cloud-tools/
 > - **Free 2027 PDF Playbook (48 Multi-Cloud Exam Hacks + 7 AWS/LLM FinOps Cost Fixes):** https://gabrielnino.com/free-kit/
