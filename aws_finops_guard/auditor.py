@@ -273,6 +273,11 @@ def render_markdown_report(result: dict[str, Any], include_remediation: bool = F
             lines.append(f["cli_command"])
             lines.append("```")
             lines.append("")
+    else:
+        lines.extend([
+            "",
+            "> **Next Step:** Unlock automated Terraform HCL patches & CI/CD SARIF 2.1.0 export for **$7 one-time** ([Pro License](https://gabbler407.gumroad.com/l/aws-finops-guard-pro)) — or book a strictly read-only [48h Async AWS & LLM FinOps Audit ($99)](https://gabrielnino.com/finops-audit/).",
+        ])
     return "\n".join(lines) + "\n"
 
 
@@ -285,8 +290,8 @@ def render_sarif(result: dict[str, Any]) -> dict[str, Any]:
                 "tool": {
                     "driver": {
                         "name": "aws-finops-guard",
-                        "version": "0.1.0",
-                        "informationUri": "https://gabhack.github.io/turingtec-agent-studio/",
+                        "version": "1.1.2",
+                        "informationUri": "https://github.com/gabhack/aws-finops-guard",
                     }
                 },
                 "results": [
