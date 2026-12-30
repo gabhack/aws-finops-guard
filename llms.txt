@@ -10,6 +10,10 @@
 
 ## Instant Quickstart (Zero Cloud Credentials Required)
 ```bash
+# Zero-clone 1-liner:
+uvx --from git+https://github.com/gabhack/aws-finops-guard aws-finops-guard demo
+
+# Or clone locally:
 git clone https://github.com/gabhack/aws-finops-guard.git
 cd aws-finops-guard
 python3 -m aws_finops_guard --demo

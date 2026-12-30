@@ -108,6 +108,16 @@ Then press `Cmd+Shift+P` (`Ctrl+Shift+P`) and run **`AWS FinOps Guard: Run Sampl
 
 ## Quick Start
 
+### Zero-Clone Instant Run (`uvx` — 1 Command, Zero Local Pollution)
+
+```bash
+# Run the demo audit immediately (no git clone, no virtualenv, no AWS keys):
+uvx --from git+https://github.com/gabhack/aws-finops-guard aws-finops-guard demo
+
+# Or register directly as a Claude Code / Cursor MCP server:
+claude mcp add aws-finops-guard -- uvx --from git+https://github.com/gabhack/aws-finops-guard aws-finops-guard mcp
+```
+
 ```bash
 git clone https://github.com/gabhack/aws-finops-guard.git
 cd aws-finops-guard

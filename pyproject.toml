@@ -28,3 +28,7 @@ Homepage = "https://gabrielnino.com/aws-cloud-tools/"
 Repository = "https://github.com/gabhack/aws-finops-guard"
 "Pro License ($7)" = "https://gabbler407.gumroad.com/l/aws-finops-guard-pro"
 "48h Async Audit ($99)" = "https://gabrielnino.com/finops-audit/"
+
+[tool.setuptools.packages.find]
+include = ["aws_finops_guard*"]
+exclude = ["tests*", "vscode-extension*", "docs*"]
