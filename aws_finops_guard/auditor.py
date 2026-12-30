@@ -290,7 +290,7 @@ def render_sarif(result: dict[str, Any]) -> dict[str, Any]:
                 "tool": {
                     "driver": {
                         "name": "aws-finops-guard",
-                        "version": "1.1.2",
+                        "version": "1.1.3",
                         "informationUri": "https://github.com/gabhack/aws-finops-guard",
                     }
                 },

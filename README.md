@@ -83,7 +83,7 @@ Drop `aws-finops-guard` directly into any GitHub Actions workflow to post an aut
 
 ```yaml
 - name: AWS & LLM FinOps Guard
-  uses: gabhack/aws-finops-guard@v1.1.2
+  uses: gabhack/aws-finops-guard@v1.1.3
   with:
     snapshot-file: ./infra/aws-snapshot.json # omit to run built-in demo
     fail-on-waste-usd: "250"                 # optional CI cost gate
@@ -103,6 +103,35 @@ code --install-extension aws-finops-guard.vsix   # or: cursor --install-extensio
 ```
 
 Then press `Cmd+Shift+P` (`Ctrl+Shift+P`) and run **`AWS FinOps Guard: Run Sample Cloud & LLM Waste Audit`** or **`AWS FinOps Guard: Audit Current JSON Snapshot`**.
+
+---
+
+## Zero-Install Remote MCP Server (Streamable HTTP)
+
+Connect directly to our public, read-only **Streamable HTTP** remote MCP endpoint — **no install, no signup, and zero AWS keys** (pure deterministic math; credential strings are rejected):
+
+- **Endpoint:** `https://turingagentes.com/api/mcp/finops`
+- **4 Read-Only FinOps & ROI Tools:**
+  - `estimate_aws_nat_gateway_savings` — NAT Gateway data-processing savings via `$0` S3/DynamoDB VPC Gateway Endpoints + Terraform HCL snippet
+  - `estimate_bedrock_prompt_caching_savings` — AWS Bedrock Prompt Caching (up to 90% off Claude, 75% off Nova Pro) & 50% Batch API savings
+  - `audit_aws_waste_checklist` — 6-signal AWS spend checklist with prioritized monthly/annual savings ranges
+  - `estimate_b2b_quote_recovery_roi` — B2B quote follow-up recovery revenue & payback days
+
+```bash
+# Claude Code (1 command, zero local install):
+claude mcp add --transport http aws-finops-guard https://turingagentes.com/api/mcp/finops
+```
+
+```json
+{
+  "mcpServers": {
+    "aws-finops-guard-remote": {
+      "type": "streamable-http",
+      "url": "https://turingagentes.com/api/mcp/finops"
+    }
+  }
+}
+```
 
 ---
 

@@ -33,7 +33,7 @@ def verify_license_remote(license_key: str, product_id: str | None = None, incre
     req = urllib.request.Request(
         "https://api.gumroad.com/v2/licenses/verify",
         data=data,
-        headers={"Content-Type": "application/x-www-form-urlencoded", "User-Agent": "aws-finops-guard/1.1.2"},
+        headers={"Content-Type": "application/x-www-form-urlencoded", "User-Agent": "aws-finops-guard/1.1.3"},
         method="POST",
     )
     with urllib.request.urlopen(req, timeout=10) as resp:
