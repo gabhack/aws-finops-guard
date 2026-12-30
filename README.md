@@ -5,6 +5,8 @@
 [![MCP stdio](https://img.shields.io/badge/MCP-stdio%20Server-1c69d4?style=for-the-badge)](https://modelcontextprotocol.io/)
 [![Zero Dependencies](https://img.shields.io/badge/Python-3.10%2B%20Zero%20Deps-059669?style=for-the-badge)](#quick-start)
 [![Turing Agentes](https://img.shields.io/badge/Live%20Demo-Turing%20Agentes-4f46e5?style=for-the-badge)](https://turingagentes.com/)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gabhack-aws-finops-guard-163094f5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gabhack-aws-finops-guard-163094f5)
+
 
 Zero-dependency **Open-Core CLI & Model Context Protocol (MCP) Server** that audits AWS infrastructure snapshots and AI Agent / LLM token spend in seconds — locally, read-only, with **zero cloud credentials sent to any third party**.
 
