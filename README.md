@@ -106,6 +106,14 @@ Then press `Cmd+Shift+P` (`Ctrl+Shift+P`) and run **`AWS FinOps Guard: Run Sampl
 
 ---
 
+## Glama MCP Server Listing & Inspector
+
+[![gabhack/aws-finops-guard MCP server](https://glama.ai/mcp/servers/gabhack/aws-finops-guard/badges/score.svg)](https://glama.ai/mcp/servers/gabhack/aws-finops-guard)
+
+Try `aws-finops-guard` on its [Glama MCP server listing](https://glama.ai/mcp/servers/gabhack/aws-finops-guard) before installing it locally — you can browse the server's tools, check its quality score, and test it online using [MCP Inspector](https://glama.ai/mcp/inspector).
+
+---
+
 ## Quick Start
 
 ### Zero-Clone Instant Run (`uvx` — 1 Command, Zero Local Pollution)
