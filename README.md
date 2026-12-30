@@ -110,6 +110,7 @@ Then press `Cmd+Shift+P` (`Ctrl+Shift+P`) and run **`AWS FinOps Guard: Run Sampl
 
 Connect directly to our public, read-only **Streamable HTTP** remote MCP endpoint — **no install, no signup, and zero AWS keys** (pure deterministic math; credential strings are rejected):
 
+- **Official MCP Registry Listing:** [`com.turingagentes/aws-finops-guard` (v1.1.3 · Active)](https://registry.modelcontextprotocol.io/v0.1/servers?search=aws-finops-guard)
 - **Endpoint:** `https://turingagentes.com/api/mcp/finops`
 - **4 Read-Only FinOps & ROI Tools:**
   - `estimate_aws_nat_gateway_savings` — NAT Gateway data-processing savings via `$0` S3/DynamoDB VPC Gateway Endpoints + Terraform HCL snippet
@@ -231,7 +232,7 @@ Clone https://github.com/gabhack/aws-finops-guard.git into a local folder, verif
 ## Multi-Registry Metadata
 
 This repository ships with complete MCP registry manifests:
-- [`server.json`](./server.json) — Official MCP Registry manifest (`io.github.gabhack/aws-finops-guard`)
+- [`server.json`](./server.json) — Official MCP Registry manifest ([`com.turingagentes/aws-finops-guard`](https://registry.modelcontextprotocol.io/v0.1/servers?search=aws-finops-guard) — live)
 - [`glama.json`](./glama.json) — Glama MCP Directory manifest
 - [`smithery.yaml`](./smithery.yaml) — Smithery MCP Registry manifest
 

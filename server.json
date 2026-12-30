@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.gabhack/aws-finops-guard",
+  "name": "com.turingagentes/aws-finops-guard",
   "title": "AWS FinOps Guard",
   "description": "Zero-key AWS Cloud, Bedrock LLM FinOps savings & B2B ROI read-only remote MCP server.",
   "websiteUrl": "https://gabrielnino.com/aws-cloud-tools/",
