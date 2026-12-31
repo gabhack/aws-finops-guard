@@ -16,7 +16,8 @@ Zero-dependency **Open-Core CLI & Model Context Protocol (MCP) Server** that aud
 > ```
 
 > **Try Our Free Browser-Only AWS & AI FinOps Tools (Zero Install · Zero Signup):**
-> - **48h Async AWS & LLM FinOps Audit (`$99` Flat — Done-For-You Cost Blueprint + Terraform PRs):** https://gabrielnino.com/finops-audit/ ([Direct Checkout →](https://gabbler407.gumroad.com/l/aws-finops-audit-99))
+> - **30-Second AWS & LLM Waste Self-Diagnostic + 48h Async Audit (`$99` Flat · Card & PayPal):** https://gabrielnino.com/finops-audit/#self-diagnostic ([Direct Checkout →](https://gabbler407.gumroad.com/l/aws-finops-audit-99))
+- **Claude Code + MCP + Terraform FinOps Starter Kit (`$3.99` One-Time · `.mcp.json` + `CLAUDE.md` + 5 Terraform Modules · Card & PayPal):** https://gabbler407.gumroad.com/l/claude-mcp-finops-kit
 > - **100 Free AWS & LLM FinOps Calculators (Kafka/MSK/Redpanda, ClickHouse/Snowflake, H100/B200 GPU, Render/ECS, NAT GW, EBS gp3):** https://gabrielnino.com/aws-cloud-tools/
 > - **Free 2027 PDF Playbook (48 Multi-Cloud Exam Hacks + 7 AWS/LLM FinOps Cost Fixes):** https://gabrielnino.com/free-kit/
 > - **FinOps Certified Practitioner (FOCP) + FOCUS 1.2 Study Guide & AWS Scenarios (2027):** https://gabrielnino.com/cloudcert-lab/exams/finops-certified-practitioner-focus-1-2-guide-2027/
@@ -37,7 +38,7 @@ Zero-dependency **Open-Core CLI & Model Context Protocol (MCP) Server** that aud
 | `--sarif` (SARIF 2.1.0) for GitHub Code Scanning & CI/CD gates | — | ✅ | ✅ |
 | 14-day offline license grace cache + CI/CD env var support | — | ✅ | ✅ |
 | Senior Architect manual review of your real AWS/LLM bill + PR-ready savings roadmap in 48h | — | — | ✅ |
-| **Get Access** | `git clone` below | [Unlock Pro ($7 One-Time · Reg. $49)](https://gabbler407.gumroad.com/l/aws-finops-guard-pro?utm_source=github&utm_medium=readme&utm_campaign=aws-finops-guard) | [Book 48h Async Audit ($99)](https://gabrielnino.com/finops-audit/) · [Checkout →](https://gabbler407.gumroad.com/l/aws-finops-audit-99) |
+| **Get Access** | `git clone` below | [Unlock Pro ($7 · Card & PayPal)](https://gabbler407.gumroad.com/l/aws-finops-guard-pro?utm_source=github&utm_medium=readme&utm_campaign=aws-finops-guard) | [Book 48h Async Audit ($99)](https://gabrielnino.com/finops-audit/) · [Checkout →](https://gabbler407.gumroad.com/l/aws-finops-audit-99) |
 
 ---
 
@@ -232,7 +233,7 @@ Clone https://github.com/gabhack/aws-finops-guard.git into a local folder, verif
 ## Multi-Registry Metadata
 
 This repository ships with complete MCP registry manifests:
-- [`server.json`](./server.json) — Official MCP Registry manifest ([`com.turingagentes/aws-finops-guard`](https://registry.modelcontextprotocol.io/v0.1/servers?search=aws-finops-guard) — live)
+- [`server.json`](./server.json) — Official MCP Registry manifest ([`com.turingagentes/aws-finops-guard`](https://registry.modelcontextprotocol.io/v0.1/servers?search=aws-finops-guard) — live · also see sibling [`com.turingagentes/cloudcert-exam-prep`](https://registry.modelcontextprotocol.io/v0.1/servers?search=cloudcert) for 16 cloud/AI certs)
 - [`glama.json`](./glama.json) — Glama MCP Directory manifest
 - [`smithery.yaml`](./smithery.yaml) — Smithery MCP Registry manifest
 
