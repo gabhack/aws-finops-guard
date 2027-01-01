@@ -241,7 +241,7 @@ This repository ships with complete MCP registry manifests:
 
 ## Built by Gabriel Niño · Ecosystem & Engineering Services
 
-- **Main Hub (42 KDP Books, Blog & Open-Source Tools):** https://gabrielnino.com/
+- **Main Hub (43 KDP Books, Blog & Open-Source Tools):** https://gabrielnino.com/
 - **48h Async AWS & LLM FinOps Audit (`$99` Flat):** https://gabrielnino.com/finops-audit/ ([Checkout →](https://gabbler407.gumroad.com/l/aws-finops-audit-99))
 - **Live AI & MCP Engineering Workshops:** https://gabrielnino.com/taller-ia/
 - **Custom MCP & Cloud Architecture Sprints:** https://gabrielnino.com/sprints/
@@ -249,6 +249,7 @@ This repository ships with complete MCP registry manifests:
 - **Free 2027 48-Hack Multi-Cloud & AWS FinOps PDF Kit:** https://gabrielnino.com/free-kit/
 - **FinOps Certified Practitioner (FOCP) + FOCUS 1.2 Study Guide (2027):** https://gabrielnino.com/cloudcert-lab/exams/finops-certified-practitioner-focus-1-2-guide-2027/
 - **Multi-Cloud & AI Certification Simulator (CloudCert Lab · 4,220 Qs · Pro `$3.99`):** https://gabrielnino.com/cloudcert-lab/
+- **NEW 2027 2-in-1 Paperback Omnibus (*Production AI Agent Engineering: Claude Code + FastMCP & Self-Hosted n8n*):** https://www.amazon.com/dp/B0HYNP5Y5P
 - **Building Production MCP Servers & AI Agents Handbook (Paperback / Kindle / KU `$0`):** https://www.amazon.com/dp/B0HVHRX4YP
 - **AWS AI SaaS Terraform Starter (MIT Open-Core):** https://github.com/gabhack/aws-ai-saas-terraform-starter
 - **Apify Dual-Mode MCP Server Suite:** https://github.com/gabhack/apify-cloud-mcp-suite
