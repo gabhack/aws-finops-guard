@@ -46,3 +46,31 @@ class TestAwsFinopsGuard(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_mcp_malformed_numeric_inputs_return_is_error():
+    from aws_finops_guard.mcp_server import handle_rpc
+    for bad_val in ["bad", True, -5, "nan", "inf", {"nested": 1}]:
+        resp = handle_rpc({
+            "jsonrpc": "2.0",
+            "id": 77,
+            "method": "tools/call",
+            "params": {
+                "name": "compare_llm_token_cost",
+                "arguments": {"monthly_input_millions": bad_val, "monthly_output_millions": 10},
+            },
+        })
+        assert resp is not None
+        assert resp["result"]["isError"] is True
+        assert "Invalid numeric" in resp["result"]["content"][0]["text"]
+    # Also verify valid call still succeeds cleanly
+    ok_resp = handle_rpc({
+        "jsonrpc": "2.0",
+        "id": 78,
+        "method": "tools/call",
+        "params": {
+            "name": "compare_llm_token_cost",
+            "arguments": {"monthly_input_millions": 10, "monthly_output_millions": 2},
+        },
+    })
+    assert ok_resp is not None and ok_resp["result"].get("isError") is not True

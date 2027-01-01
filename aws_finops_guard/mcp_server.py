@@ -53,6 +53,23 @@ TOOLS = [
 ]
 
 
+import math
+
+
+def _parse_nonneg_float(value: Any, field: str, default: float = 0.0) -> tuple[float | None, str | None]:
+    if value is None or value == "":
+        return default, None
+    if isinstance(value, bool):
+        return None, f"Invalid numeric type for '{field}': boolean is not allowed."
+    try:
+        num = float(value)
+    except (TypeError, ValueError):
+        return None, f"Invalid numeric value for '{field}': expected a finite number >= 0."
+    if not math.isfinite(num) or num < 0:
+        return None, f"Invalid numeric value for '{field}': expected a finite number >= 0."
+    return num, None
+
+
 def handle_rpc(msg: dict[str, Any]) -> dict[str, Any] | None:
     req_id = msg.get("id")
     method = msg.get("method", "")
@@ -103,8 +120,12 @@ def handle_rpc(msg: dict[str, Any]) -> dict[str, Any] | None:
                 "result": {"content": [{"type": "text", "text": json.dumps(compact, indent=2)}]},
             }
         if name == "compare_llm_token_cost":
-            in_m = float(args.get("monthly_input_millions", 0) or 0)
-            out_m = float(args.get("monthly_output_millions", 0) or 0)
+            in_m, err_in = _parse_nonneg_float(args.get("monthly_input_millions"), "monthly_input_millions", 0.0)
+            if err_in:
+                return {"jsonrpc": "2.0", "id": req_id, "result": {"isError": True, "content": [{"type": "text", "text": err_in}]}}
+            out_m, err_out = _parse_nonneg_float(args.get("monthly_output_millions"), "monthly_output_millions", 0.0)
+            if err_out:
+                return {"jsonrpc": "2.0", "id": req_id, "result": {"isError": True, "content": [{"type": "text", "text": err_out}]}}
             rows = sorted(
                 [
                     {
